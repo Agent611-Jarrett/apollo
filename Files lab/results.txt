@@ -1,0 +1,6 @@
+Number of a's in the file: 11964
+Number of e's in the file: 18870
+Number of i's in the file: 9482
+Number of o's in the file: 11134
+Number of u's in the file: 4200
+Total number of vowels in the file: 55650

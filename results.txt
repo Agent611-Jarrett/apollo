@@ -1,0 +1,2 @@
+EndValue: 890
+Result: 396495
